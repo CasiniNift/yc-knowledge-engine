@@ -1,0 +1,23 @@
+# Data collection
+youtube-transcript-api>=0.6.2
+google-api-python-client>=2.100.0
+yt-dlp>=2024.1.0
+
+# Database
+psycopg2-binary>=2.9.10
+pgvector>=0.2.4
+sqlalchemy>=2.0.23
+
+# Embeddings (FREE - local)
+sentence-transformers>=2.2.2
+
+# RAG (Claude API - no llama-index needed)
+anthropic>=0.18.0
+
+# UI
+streamlit>=1.31.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+tqdm>=4.66.0
